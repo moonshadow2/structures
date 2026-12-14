@@ -4,6 +4,12 @@
 
 Run all commands from the `src` directory. The commands in the next two sections need [uv](https://docs.astral.sh/uv/); see "Without uv" if you don't have it.
 
+## Change Directory
+
+```bash
+cd src/
+```
+
 ## Run one test file (Recommended)
 
 Use the command that matches how the tests are written.
